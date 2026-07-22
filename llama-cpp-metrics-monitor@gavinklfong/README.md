@@ -2,6 +2,8 @@
 
 A Cinnamon applet that displays real-time LLM inference metrics and system hardware statistics.
 
+![Applet Screenshot](screenshot.png)
+
 ## Configuration
 
 Settings can be configured through the Cinnamon applet settings dialog.
